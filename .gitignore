@@ -1,0 +1,117 @@
+############################
+# OS-SPECIFIC FILES
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+############################
+# JAVA / SPRING BOOT
+############################
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build directories
+/target/
+/build/
+/out/           # IntelliJ build output
+
+# Maven
+*.versionsBackup
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (if using Gradle instead of Maven)
+.gradle/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar   # keep wrapper jar for portability
+
+# Logs
+*.log
+*.out
+*.tmp
+hs_err_pid*
+
+# Spring Boot PID files
+*.pid
+
+############################
+# CONFIGURATION / SECRETS
+############################
+# Environment files
+.env
+.env.*       # e.g., .env.dev, .env.prod
+
+# Sensitive Spring profiles
+application-*.yml
+application-*.yaml
+application-*.properties
+# Allow template/example files:
+!src/main/resources/application.yml
+!src/main/resources/application.properties
+
+############################
+# INTELLIJ IDEA
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# JetBrains User-Specific
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/httpRequests/
+.idea/**/shelf/
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/sonarlint/
+
+############################
+# TEST / COVERAGE
+############################
+/coverage/
+/test-output/
+/*.lcov
+*.exec
+*.ec
+*.coverage
+
+############################
+# DOCKER
+############################
+/docker-data/
+/docker-compose.override.yml
+
+############################
+# OTHER
+############################
+*.swp
+*.swo
+*.bak
+*.tmp
+*.swp
